@@ -1,0 +1,1726 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KOVA FOOTWEAR — Contemporary Shoe Collection &amp; Artisanal Craft</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Cormorant Garamond (Editorial), Plus Jakarta Sans (UI), JetBrains Mono (Sizes/SKUs) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            kova: {
+              ivory: '#FAF9F6',
+              sand: '#F2EFE9',
+              espresso: '#111010',
+              charcoal: '#1C1A19',
+              terracotta: '#C25934',
+              cognac: '#9A3F20',
+              gold: '#D97706'
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(194, 89, 52, 0.35);
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+
+<body class="bg-[#FAF9F6] text-stone-900 dark:bg-[#111010] dark:text-stone-100 font-sans antialiased transition-colors duration-300 selection:bg-[#C25934] selection:text-white">
+
+  <!-- ==================== TOP EDITORIAL ANNOUNCEMENT BAR ==================== -->
+  <div id="announcement-bar" class="bg-stone-950 text-stone-200 text-xs py-2 px-4 relative z-50 border-b border-stone-800">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-2">
+      <span class="hidden sm:inline font-mono text-[11px] tracking-widest text-amber-400 uppercase">AUTUMN / WINTER ’26 DROP</span>
+      <p class="text-center flex-1 font-medium tracking-wide">
+        Complimentary Express Delivery on orders over <span class="text-amber-400 font-mono font-semibold">₦120,000</span> &bull; Free 14-Day Size Exchanges
+      </p>
+      <button onclick="document.getElementById('announcement-bar').classList.add('hidden')" aria-label="Dismiss banner" class="text-stone-400 hover:text-white p-1">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== STICKY HEADER ==================== -->
+  <header class="sticky top-0 z-40 bg-[#FAF9F6]/90 dark:bg-[#111010]/90 backdrop-blur-xl border-b border-stone-200/80 dark:border-stone-800/80 transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-18 py-3.5 gap-3">
+        
+        <!-- Left: Mobile Drawer Button + Bespoke KOVA Monogram Logo -->
+        <div class="flex items-center gap-3">
+          <button onclick="toggleMobileMenu()" aria-label="Open menu" class="lg:hidden p-2.5 rounded-xl bg-stone-200/70 dark:bg-stone-800 text-stone-800 dark:text-stone-200">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+
+          <a href="#" onclick="resetFilters()" class="flex items-center gap-3 group">
+            <!-- Custom SVG Logo: Geometric Shoe Last + K Monogram -->
+            <div class="w-10 h-10 rounded-xl shadow-md shadow-[#C25934]/20 group-hover:scale-105 transition-transform flex-shrink-0">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                <defs>
+                  <linearGradient id="kovaLogoBg" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#1C1917"/>
+                    <stop offset="100%" stop-color="#C25934"/>
+                  </linearGradient>
+                </defs>
+                <rect width="48" height="48" rx="12" fill="url(#kovaLogoBg)"/>
+                <rect x="2" y="2" width="44" height="44" rx="10" stroke="#F59E0B" stroke-opacity="0.3" stroke-width="1.2"/>
+                <!-- Stylized Shoe Sole Curve & K Monogram -->
+                <path d="M15 13V33M15 24L27 13M20 20L32 31" stroke="#FAF9F6" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M12 35.5C18 35.5 23 32.5 35 33.5" stroke="#F59E0B" stroke-width="2.6" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <span class="font-serif font-bold text-2xl tracking-wider leading-none text-stone-900 dark:text-white block">
+                KOVA
+              </span>
+              <span class="font-mono text-[9px] font-semibold tracking-[0.28em] text-[#C25934] dark:text-amber-400 block mt-0.5">
+                FOOTWEAR STUDIO
+              </span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Center: Desktop Collection Links -->
+        <nav class="hidden lg:flex items-center gap-1">
+          <button onclick="filterCategory('All', true)" class="px-3 py-2 rounded-xl text-xs xl:text-sm font-semibold text-stone-700 dark:text-stone-300 hover:text-[#C25934] dark:hover:text-amber-400 transition">All Footwear</button>
+          <button onclick="filterCategory('Sneakers', true)" class="px-3 py-2 rounded-xl text-xs xl:text-sm font-semibold text-stone-700 dark:text-stone-300 hover:text-[#C25934] dark:hover:text-amber-400 transition">Sneakers</button>
+          <button onclick="filterCategory('Loafers & Dress', true)" class="px-3 py-2 rounded-xl text-xs xl:text-sm font-semibold text-stone-700 dark:text-stone-300 hover:text-[#C25934] dark:hover:text-amber-400 transition">Loafers &amp; Dress</button>
+          <button onclick="filterCategory('Boots', true)" class="px-3 py-2 rounded-xl text-xs xl:text-sm font-semibold text-stone-700 dark:text-stone-300 hover:text-[#C25934] dark:hover:text-amber-400 transition">Boots</button>
+          <button onclick="filterCategory('Running & Athletic', true)" class="px-3 py-2 rounded-xl text-xs xl:text-sm font-semibold text-stone-700 dark:text-stone-300 hover:text-[#C25934] dark:hover:text-amber-400 transition">Running</button>
+          <button onclick="filterCategory('Slides & Clogs', true)" class="px-3 py-2 rounded-xl text-xs xl:text-sm font-semibold text-stone-700 dark:text-stone-300 hover:text-[#C25934] dark:hover:text-amber-400 transition">Slides &amp; Clogs</button>
+        </nav>
+
+        <!-- Right: Search, Size Guide, Wishlist, Theme, Bag -->
+        <div class="flex items-center gap-2">
+          <!-- Predictive Search Input -->
+          <div class="relative hidden md:block w-52 xl:w-64">
+            <div class="relative flex items-center">
+              <i class="fa-solid fa-magnifying-glass absolute left-3.5 text-stone-400 text-xs"></i>
+              <input
+                id="search-input"
+                type="text"
+                placeholder="Search Nike, Samba, Timberland..."
+                autocomplete="off"
+                oninput="handleSearch(this.value)"
+                onfocus="handleSearch(this.value)"
+                class="w-full pl-9 pr-8 py-2 text-xs sm:text-sm rounded-full bg-stone-200/70 dark:bg-stone-800/90 border border-transparent focus:border-[#C25934] focus:bg-white dark:focus:bg-stone-900 text-stone-900 dark:text-white placeholder-stone-400 outline-none transition"
+              />
+              <button id="clear-search-btn" onclick="clearSearch()" class="hidden absolute right-3 text-stone-400 hover:text-stone-700 dark:hover:text-white text-xs">
+                <i class="fa-solid fa-circle-xmark"></i>
+              </button>
+            </div>
+            <div id="search-dropdown" class="hidden absolute right-0 mt-2 w-80 bg-white dark:bg-[#1C1A19] rounded-2xl shadow-2xl border border-stone-200 dark:border-stone-800 overflow-hidden z-50">
+              <div id="search-results-list" class="max-h-80 overflow-y-auto divide-y divide-stone-100 dark:divide-stone-800"></div>
+            </div>
+          </div>
+
+          <!-- Mobile Search Trigger -->
+          <button onclick="toggleMobileSearch()" aria-label="Search shoes" class="md:hidden p-2.5 rounded-full bg-stone-200/70 dark:bg-stone-800 text-stone-700 dark:text-stone-200">
+            <i class="fa-solid fa-magnifying-glass text-sm"></i>
+          </button>
+
+          <!-- Size Guide Button -->
+          <button onclick="openSizeGuideModal()" title="EU / UK / US Size Chart" class="hidden sm:flex items-center gap-1.5 px-3 py-2 rounded-full bg-stone-200/70 dark:bg-stone-800 text-stone-800 dark:text-stone-200 hover:bg-stone-300/70 dark:hover:bg-stone-700 text-xs font-mono font-semibold transition">
+            <i class="fa-solid fa-ruler-horizontal text-[#C25934] dark:text-amber-400"></i>
+            <span>Size Guide</span>
+          </button>
+
+          <!-- Wishlist Button -->
+          <button onclick="openWishlistModal()" aria-label="Wishlist" class="relative p-2.5 rounded-full bg-stone-200/70 dark:bg-stone-800 text-stone-800 dark:text-stone-200 hover:text-[#C25934] transition">
+            <i class="fa-regular fa-heart"></i>
+            <span id="wishlist-badge" class="hidden absolute -top-1 -right-1 min-w-[18px] h-[18px] px-1 rounded-full bg-[#C25934] text-white font-mono font-bold text-[10px] flex items-center justify-center">0</span>
+          </button>
+
+          <!-- Light/Dark Theme Toggle -->
+          <button onclick="toggleTheme()" aria-label="Toggle theme" class="p-2.5 rounded-full bg-stone-200/70 dark:bg-stone-800 text-stone-800 dark:text-amber-400 transition">
+            <i id="theme-icon" class="fa-solid fa-moon"></i>
+          </button>
+
+          <!-- Shopping Bag Trigger -->
+          <button onclick="toggleBagDrawer(true)" class="flex items-center gap-2 px-4 py-2.5 rounded-full bg-stone-900 dark:bg-[#C25934] hover:bg-[#C25934] dark:hover:bg-[#a84826] text-white font-semibold text-xs sm:text-sm shadow-md transition">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="hidden sm:inline">Bag</span>
+            <span id="bag-badge" class="min-w-[20px] h-5 px-1.5 rounded-full bg-white text-stone-900 font-mono font-bold text-xs flex items-center justify-center">0</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Search Expandable -->
+      <div id="mobile-search-bar" class="hidden md:hidden pb-3">
+        <input
+          id="mobile-search-input"
+          type="text"
+          placeholder="Search Air Force 1, Samba, Clarks, Crocs..."
+          oninput="handleSearch(this.value, true)"
+          class="w-full px-4 py-2.5 text-sm rounded-full bg-stone-200/80 dark:bg-stone-800 text-stone-900 dark:text-white outline-none focus:ring-2 focus:ring-[#C25934]"
+        />
+        <div id="mobile-search-results" class="hidden mt-2 bg-white dark:bg-[#1C1A19] rounded-2xl border border-stone-200 dark:border-stone-800 divide-y divide-stone-100 dark:divide-stone-800 max-h-60 overflow-y-auto"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MOBILE NAVIGATION DRAWER ==================== -->
+  <div id="mobile-menu-overlay" class="hidden fixed inset-0 z-50 bg-stone-950/60 backdrop-blur-sm" onclick="toggleMobileMenu()">
+    <div class="w-72 max-w-[85vw] h-full bg-[#FAF9F6] dark:bg-[#1C1A19] p-6 flex flex-col justify-between shadow-2xl overflow-y-auto" onclick="event.stopPropagation()">
+      <div>
+        <div class="flex items-center justify-between pb-4 border-b border-stone-200 dark:border-stone-800">
+          <span class="font-serif font-bold text-xl tracking-wider">KOVA FOOTWEAR</span>
+          <button onclick="toggleMobileMenu()" class="p-2 rounded-full bg-stone-200/70 dark:bg-stone-800"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="mt-5 space-y-1">
+          <p class="font-mono text-[10px] uppercase tracking-widest text-stone-400 px-3 mb-2">Categories</p>
+          <button onclick="filterCategory('All', true); toggleMobileMenu()" class="w-full text-left px-3 py-2.5 rounded-xl font-semibold text-sm hover:bg-stone-200/70 dark:hover:bg-stone-800">All Footwear (16)</button>
+          <button onclick="filterCategory('Sneakers', true); toggleMobileMenu()" class="w-full text-left px-3 py-2.5 rounded-xl font-semibold text-sm hover:bg-stone-200/70 dark:hover:bg-stone-800">Sneakers</button>
+          <button onclick="filterCategory('Loafers & Dress', true); toggleMobileMenu()" class="w-full text-left px-3 py-2.5 rounded-xl font-semibold text-sm hover:bg-stone-200/70 dark:hover:bg-stone-800">Loafers &amp; Dress</button>
+          <button onclick="filterCategory('Boots', true); toggleMobileMenu()" class="w-full text-left px-3 py-2.5 rounded-xl font-semibold text-sm hover:bg-stone-200/70 dark:hover:bg-stone-800">Boots</button>
+          <button onclick="filterCategory('Running & Athletic', true); toggleMobileMenu()" class="w-full text-left px-3 py-2.5 rounded-xl font-semibold text-sm hover:bg-stone-200/70 dark:hover:bg-stone-800">Running &amp; Athletic</button>
+          <button onclick="filterCategory('Slides & Clogs', true); toggleMobileMenu()" class="w-full text-left px-3 py-2.5 rounded-xl font-semibold text-sm hover:bg-stone-200/70 dark:hover:bg-stone-800">Slides &amp; Clogs</button>
+        </div>
+        <div class="mt-6 pt-4 border-t border-stone-200 dark:border-stone-800 space-y-1">
+          <button onclick="toggleMobileMenu(); openSizeGuideModal()" class="w-full text-left px-3 py-2.5 rounded-xl font-semibold text-sm text-[#C25934] dark:text-amber-400">EU / UK / US Size Chart</button>
+          <a href="#care-journal" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-stone-600 dark:text-stone-300">Leather &amp; Sneaker Care Guide</a>
+        </div>
+      </div>
+      <div class="p-4 rounded-2xl bg-stone-200/70 dark:bg-stone-800/80 text-xs">
+        <p class="font-bold mb-1">100% Authentic Footwear</p>
+        <p class="text-stone-600 dark:text-stone-400">Boxed original pairs from Nike, Adidas, New Balance, Clarks, Timberland &amp; more.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== EDITORIAL HERO LOOKBOOK ==================== -->
+  <section class="relative overflow-hidden py-10 sm:py-14 lg:py-20 bg-gradient-to-br from-[#F2EFE9] via-[#FAF9F6] to-[#EFEAE1] dark:from-[#161413] dark:via-[#111010] dark:to-[#1C1917] border-b border-stone-200/80 dark:border-stone-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        
+        <!-- Left Editorial Copy -->
+        <div class="lg:col-span-6 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/80 dark:bg-stone-900 border border-stone-300/70 dark:border-stone-700 text-[#C25934] dark:text-amber-400 font-mono text-xs font-semibold">
+            <span class="w-2 h-2 rounded-full bg-[#C25934] dark:bg-amber-400"></span>
+            <span>AUTHENTIC GLOBAL BRANDS &bull; IN STOCK NIGERIA</span>
+          </div>
+
+          <h1 class="font-serif font-bold text-4xl sm:text-6xl xl:text-[62px] text-stone-900 dark:text-white leading-[1.05] tracking-tight">
+            Iconic Sneakers, <span class="italic text-[#C25934] dark:text-amber-400">Genuine</span> Leather &amp; Boots.
+          </h1>
+
+          <p class="text-base sm:text-lg text-stone-600 dark:text-stone-300 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+            Shop verified, box-fresh footwear from <strong class="text-stone-900 dark:text-white">Nike, Adidas, New Balance, Timberland, Clarks, Converse, Dr. Martens, Vans &amp; Crocs</strong> at real Nigerian market prices with nationwide delivery.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-1">
+            <a href="#collection-section" class="w-full sm:w-auto px-8 py-4 rounded-full bg-stone-900 dark:bg-[#C25934] hover:bg-[#C25934] dark:hover:bg-[#a84826] text-white font-bold text-sm sm:text-base shadow-xl transition flex items-center justify-center gap-2.5">
+              <span>Shop All 16 Models</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <button onclick="openSizeGuideModal()" class="w-full sm:w-auto px-7 py-4 rounded-full bg-white/90 dark:bg-stone-800/90 hover:bg-white dark:hover:bg-stone-700 text-stone-900 dark:text-white font-bold text-sm sm:text-base border border-stone-300/80 dark:border-stone-700 flex items-center justify-center gap-2 transition">
+              <i class="fa-solid fa-ruler-horizontal text-[#C25934] dark:text-amber-400"></i>
+              <span>EU / UK / US Size Chart</span>
+            </button>
+          </div>
+
+          <!-- Editorial Craft Pillars -->
+          <div class="pt-4 grid grid-cols-3 gap-4 max-w-md mx-auto lg:mx-0 border-t border-stone-300/70 dark:border-stone-800">
+            <div>
+              <p class="font-serif font-bold text-xl sm:text-2xl text-stone-900 dark:text-white">9 Brands</p>
+              <p class="text-xs text-stone-500">Original Boxed Stock</p>
+            </div>
+            <div>
+              <p class="font-serif font-bold text-xl sm:text-2xl text-stone-900 dark:text-white">24–48 Hr</p>
+              <p class="text-xs text-stone-500">Lagos, Osun &amp; Abuja</p>
+            </div>
+            <div>
+              <p class="font-serif font-bold text-xl sm:text-2xl text-stone-900 dark:text-white">EU 37–45</p>
+              <p class="text-xs text-stone-500">Free Size Exchanges</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Real Photography Hero Spotlight Card -->
+        <div class="lg:col-span-6">
+          <div class="relative mx-auto max-w-lg lg:max-w-none rounded-[2rem] bg-white dark:bg-[#1C1A19] p-5 sm:p-7 border border-stone-200/80 dark:border-stone-800 shadow-2xl">
+            <div class="flex items-center justify-between mb-3">
+              <span class="px-3 py-1 rounded-full bg-[#C25934]/10 text-[#C25934] dark:text-amber-400 font-mono text-[11px] font-bold uppercase">
+                #1 BESTSELLER &bull; NIKE
+              </span>
+              <span class="font-mono text-xs text-stone-400">STYLE: CW2288-111</span>
+            </div>
+
+            <!-- Real High-Res Shoe Photography -->
+            <div class="relative rounded-2xl overflow-hidden bg-stone-100 dark:bg-stone-900 aspect-[16/10] cursor-pointer group" onclick="openPdpModal('nike-af1-white')">
+              <img
+                id="hero-shoe-img"
+                src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=85"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=85';"
+                alt="Nike Air Force 1 '07 Triple White"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute bottom-3 left-3 px-3 py-1 rounded-full bg-black/65 backdrop-blur-md text-white font-mono text-[11px]">
+                Verified Studio Photo &bull; Crisp Full-Grain Leather
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-4 pt-4 mt-4 border-t border-stone-200/80 dark:border-stone-800">
+              <div>
+                <h2 class="font-serif font-bold text-2xl text-stone-900 dark:text-white">Nike Air Force 1 ’07 Triple White</h2>
+                <p class="text-xs text-stone-500 mt-0.5">Stitched leather overlays &bull; Nike Air cushioning &bull; EU 38–45</p>
+              </div>
+
+              <div class="flex items-center gap-3 ml-auto">
+                <div class="text-right">
+                  <span class="font-mono font-extrabold text-xl text-stone-900 dark:text-white block">₦85,000</span>
+                  <span class="font-mono text-xs text-stone-400 line-through">₦98,000</span>
+                </div>
+                <button onclick="openPdpModal('nike-af1-white')" class="px-5 py-3 rounded-full bg-stone-900 dark:bg-[#C25934] hover:bg-[#C25934] text-white font-bold text-xs sm:text-sm transition shadow-lg">
+                  Select Size
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SHOP BY BRAND FILTER STRIP ==================== -->
+  <section class="py-10 sm:py-12 border-b border-stone-200/70 dark:border-stone-800/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-6 gap-2">
+        <div>
+          <span class="font-mono text-xs font-semibold uppercase tracking-widest text-[#C25934] dark:text-amber-400">Authentic Footwear Labels</span>
+          <h2 class="font-serif font-bold text-3xl sm:text-4xl text-stone-900 dark:text-white mt-1">Shop by Brand</h2>
+        </div>
+        <button onclick="filterBrand('All')" class="text-xs font-bold text-[#C25934] dark:text-amber-400 hover:underline self-start sm:self-auto">
+          View All 9 Brands &rarr;
+        </button>
+      </div>
+
+      <div id="brand-filter-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-9 gap-2.5"></div>
+    </div>
+  </section>
+
+  <!-- ==================== MAIN SHOE COLLECTION GRID ==================== -->
+  <section id="collection-section" class="py-12 sm:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Header, Brand Dropdown & Sort Controls -->
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-6">
+        <div>
+          <span class="font-mono text-xs font-semibold uppercase tracking-widest text-[#C25934] dark:text-amber-400">Real Stock &bull; Real Naira Prices</span>
+          <h2 class="font-serif font-bold text-3xl sm:text-4xl text-stone-900 dark:text-white mt-1">Complete Shoe Catalog</h2>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2.5">
+          <span id="collection-count" class="font-mono text-xs text-stone-500 bg-white dark:bg-[#1C1A19] px-3.5 py-2 rounded-full border border-stone-200 dark:border-stone-800">
+            Showing 16 pairs
+          </span>
+
+          <!-- Brand Filter Dropdown -->
+          <div class="relative">
+            <select id="brand-select" onchange="filterBrand(this.value)" aria-label="Filter by Brand" class="appearance-none bg-white dark:bg-[#1C1A19] border border-stone-200 dark:border-stone-700 text-stone-800 dark:text-stone-100 text-xs sm:text-sm font-semibold rounded-full pl-4 pr-9 py-2 outline-none focus:border-[#C25934] cursor-pointer">
+              <option value="All">Brand: All Brands (9)</option>
+              <option value="Nike">Nike</option>
+              <option value="Adidas">Adidas</option>
+              <option value="New Balance">New Balance</option>
+              <option value="Timberland">Timberland</option>
+              <option value="Clarks">Clarks</option>
+              <option value="Converse">Converse</option>
+              <option value="Dr. Martens">Dr. Martens</option>
+              <option value="Vans">Vans</option>
+              <option value="Crocs">Crocs</option>
+            </select>
+            <i class="fa-solid fa-chevron-down text-xs text-stone-400 absolute right-3.5 top-3 pointer-events-none"></i>
+          </div>
+
+          <!-- Sort Selector -->
+          <div class="relative">
+            <select id="sort-select" onchange="handleSort(this.value)" aria-label="Sort shoes" class="appearance-none bg-white dark:bg-[#1C1A19] border border-stone-200 dark:border-stone-700 text-stone-800 dark:text-stone-100 text-xs sm:text-sm font-semibold rounded-full pl-4 pr-9 py-2 outline-none focus:border-[#C25934] cursor-pointer">
+              <option value="featured">Sort: Most Popular</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating">Highest Rated</option>
+            </select>
+            <i class="fa-solid fa-chevron-down text-xs text-stone-400 absolute right-3.5 top-3 pointer-events-none"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category Pill Tabs -->
+      <div id="category-tabs" class="flex items-center gap-2 overflow-x-auto pb-4 mb-6 no-scrollbar">
+        <button data-cat="All" onclick="filterCategory('All')" class="cat-tab active px-4 py-2 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition bg-stone-900 dark:bg-[#C25934] text-white shadow-sm">
+          All Footwear
+        </button>
+        <button data-cat="Sneakers" onclick="filterCategory('Sneakers')" class="cat-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition bg-white dark:bg-[#1C1A19] text-stone-700 dark:text-stone-300 border border-stone-200 dark:border-stone-800 hover:border-[#C25934]">
+          Sneakers
+        </button>
+        <button data-cat="Loafers & Dress" onclick="filterCategory('Loafers & Dress')" class="cat-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition bg-white dark:bg-[#1C1A19] text-stone-700 dark:text-stone-300 border border-stone-200 dark:border-stone-800 hover:border-[#C25934]">
+          Loafers &amp; Dress
+        </button>
+        <button data-cat="Boots" onclick="filterCategory('Boots')" class="cat-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition bg-white dark:bg-[#1C1A19] text-stone-700 dark:text-stone-300 border border-stone-200 dark:border-stone-800 hover:border-[#C25934]">
+          Boots
+        </button>
+        <button data-cat="Running & Athletic" onclick="filterCategory('Running & Athletic')" class="cat-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition bg-white dark:bg-[#1C1A19] text-stone-700 dark:text-stone-300 border border-stone-200 dark:border-stone-800 hover:border-[#C25934]">
+          Running &amp; Athletic
+        </button>
+        <button data-cat="Slides & Clogs" onclick="filterCategory('Slides & Clogs')" class="cat-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition bg-white dark:bg-[#1C1A19] text-stone-700 dark:text-stone-300 border border-stone-200 dark:border-stone-800 hover:border-[#C25934]">
+          Slides &amp; Clogs
+        </button>
+      </div>
+
+      <!-- Product Cards Grid -->
+      <div id="shoe-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+
+      <!-- Empty State -->
+      <div id="empty-collection" class="hidden text-center py-16 px-4 bg-white dark:bg-[#1C1A19] rounded-3xl border border-stone-200 dark:border-stone-800">
+        <p class="font-serif font-bold text-2xl text-stone-900 dark:text-white">No matching shoes found</p>
+        <p class="text-sm text-stone-500 mt-1 mb-5">Try resetting your brand, category, or search filter.</p>
+        <button onclick="resetFilters()" class="px-6 py-2.5 rounded-full bg-stone-900 dark:bg-[#C25934] text-white font-semibold text-xs sm:text-sm">
+          View All 16 Models
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CAPSULE WARDROBE BUNDLE BANNER ==================== -->
+  <section class="py-12 sm:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="relative overflow-hidden rounded-[2rem] bg-stone-900 dark:bg-[#1C1A19] text-white p-7 sm:p-11 border border-stone-800 shadow-2xl">
+        <div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-[#C25934]/25 blur-3xl pointer-events-none"></div>
+        <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-4">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/20 border border-amber-400/30 text-amber-300 font-mono text-xs font-bold">
+              <i class="fa-solid fa-tag"></i>
+              <span>2-PAIR ROTATION DEAL &bull; SAVE ₦18,000</span>
+            </span>
+            <h2 class="font-serif font-bold text-3xl sm:text-5xl leading-tight">
+              Office-to-Weekend 2-Pair Rotation
+            </h2>
+            <p class="text-stone-300 text-sm sm:text-base max-w-2xl leading-relaxed">
+              Bundle the <strong class="text-white">Clarks Polished Leather Executive Penny Loafer (₦53,000)</strong> for workdays with the <strong class="text-white">Nike Air Force 1 ’07 Triple White (₦85,000)</strong> for weekends—and unlock automatic Free Express Courier Delivery.
+            </p>
+          </div>
+          <div class="lg:col-span-5 bg-white/5 backdrop-blur-md rounded-3xl p-6 border border-white/10">
+            <p class="font-mono text-xs uppercase text-amber-300">2-Pair Set (EU 42 Default / Editable in Bag)</p>
+            <div class="flex items-baseline gap-3 mt-1 mb-4">
+              <span class="font-mono font-extrabold text-3xl text-white">₦120,000</span>
+              <span class="font-mono text-sm text-stone-400 line-through">₦138,000</span>
+            </div>
+            <button onclick="addRotationBundle()" class="w-full py-3.5 px-6 rounded-full bg-[#C25934] hover:bg-[#a84826] text-white font-bold text-sm shadow-lg transition flex items-center justify-center gap-2">
+              <i class="fa-solid fa-bag-shopping"></i>
+              <span>Add 2-Pair Rotation to Bag</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== EDITORIAL CARE & STYLING JOURNAL ==================== -->
+  <section id="care-journal" class="py-12 sm:py-16 bg-[#F2EFE9]/70 dark:bg-[#161413] border-t border-stone-200/70 dark:border-stone-800/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-2">
+        <div>
+          <span class="font-mono text-xs font-semibold uppercase tracking-widest text-[#C25934] dark:text-amber-400">The KOVA Journal</span>
+          <h2 class="font-serif font-bold text-3xl sm:text-4xl text-stone-900 dark:text-white mt-1">Footwear Care &amp; Styling Notes</h2>
+        </div>
+        <p class="text-xs sm:text-sm text-stone-500">Craftsmanship tips to make every pair age gracefully.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="rounded-3xl bg-white dark:bg-[#1C1A19] p-6 border border-stone-200/80 dark:border-stone-800 flex flex-col justify-between shadow-sm">
+          <div>
+            <span class="font-mono text-[11px] font-bold text-[#C25934] dark:text-amber-400">01 &bull; LEATHER CARE</span>
+            <h3 class="font-serif font-bold text-2xl text-stone-900 dark:text-white mt-2">Conditioning Full-Grain Leather &amp; Suede</h3>
+            <p class="text-sm text-stone-600 dark:text-stone-400 mt-2.5 leading-relaxed">
+              Learn how cedar shoe trees, horsehair brushing, and nano-waterproofing sprays protect your loafers and Chelsea boots from rain and creasing.
+            </p>
+          </div>
+          <button onclick="openArticleModal(0)" class="mt-5 text-xs font-bold uppercase tracking-wider text-stone-900 dark:text-amber-400 hover:text-[#C25934] inline-flex items-center gap-1.5">
+            Read Note <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </article>
+
+        <article class="rounded-3xl bg-white dark:bg-[#1C1A19] p-6 border border-stone-200/80 dark:border-stone-800 flex flex-col justify-between shadow-sm">
+          <div>
+            <span class="font-mono text-[11px] font-bold text-[#C25934] dark:text-amber-400">02 &bull; SIZING &amp; FIT</span>
+            <h3 class="font-serif font-bold text-2xl text-stone-900 dark:text-white mt-2">How to Measure Your Foot Length in Millimeters</h3>
+            <p class="text-sm text-stone-600 dark:text-stone-400 mt-2.5 leading-relaxed">
+              Unsure between EU 41 and EU 42? Use our 60-second wall-and-paper trace method to guarantee a locked-in heel fit every time.
+            </p>
+          </div>
+          <button onclick="openSizeGuideModal()" class="mt-5 text-xs font-bold uppercase tracking-wider text-stone-900 dark:text-amber-400 hover:text-[#C25934] inline-flex items-center gap-1.5">
+            Open Size Chart <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </article>
+
+        <article class="rounded-3xl bg-white dark:bg-[#1C1A19] p-6 border border-stone-200/80 dark:border-stone-800 flex flex-col justify-between shadow-sm">
+          <div>
+            <span class="font-mono text-[11px] font-bold text-[#C25934] dark:text-amber-400">03 &bull; SNEAKER ROTATION</span>
+            <h3 class="font-serif font-bold text-2xl text-stone-900 dark:text-white mt-2">Keeping Crisp White Court Soles Spotless</h3>
+            <p class="text-sm text-stone-600 dark:text-stone-400 mt-2.5 leading-relaxed">
+              Gentle pH-neutral foam cleaning routines that lift city dust off Nappa leather uppers and rubber cup soles without yellowing.
+            </p>
+          </div>
+          <button onclick="openArticleModal(1)" class="mt-5 text-xs font-bold uppercase tracking-wider text-stone-900 dark:text-amber-400 hover:text-[#C25934] inline-flex items-center gap-1.5">
+            Read Note <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-stone-950 text-stone-300 pt-14 pb-10 border-t border-stone-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-10 border-b border-stone-800">
+        <div class="lg:col-span-4 space-y-3">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                <rect width="48" height="48" rx="12" fill="url(#kovaLogoBg)"/>
+                <path d="M15 13V33M15 24L27 13M20 20L32 31" stroke="#FAF9F6" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M12 35.5C18 35.5 23 32.5 35 33.5" stroke="#F59E0B" stroke-width="2.6" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span class="font-serif font-bold text-2xl text-white tracking-wider">KOVA FOOTWEAR</span>
+          </div>
+          <p class="text-sm text-stone-400 leading-relaxed">
+            Contemporary footwear crafted with supple full-grain leathers, breathable performance knits, and anatomical comfort footbeds.
+          </p>
+        </div>
+
+        <div class="lg:col-span-3 space-y-2">
+          <h4 class="font-mono text-xs font-bold uppercase tracking-wider text-white">Collections</h4>
+          <ul class="space-y-1.5 text-sm text-stone-400">
+            <li><button onclick="filterCategory('Sneakers', true)" class="hover:text-amber-400">Sneakers (Nike, Adidas, NB)</button></li>
+            <li><button onclick="filterCategory('Loafers & Dress', true)" class="hover:text-amber-400">Loafers &amp; Dress Shoes</button></li>
+            <li><button onclick="filterCategory('Boots', true)" class="hover:text-amber-400">Timberland &amp; Chelsea Boots</button></li>
+            <li><button onclick="filterCategory('Running & Athletic', true)" class="hover:text-amber-400">Running &amp; Athletic</button></li>
+            <li><button onclick="filterCategory('Slides & Clogs', true)" class="hover:text-amber-400">Slides &amp; Crocs Clogs</button></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-2 space-y-2">
+          <h4 class="font-mono text-xs font-bold uppercase tracking-wider text-white">Client Care</h4>
+          <ul class="space-y-1.5 text-sm text-stone-400">
+            <li><button onclick="openSizeGuideModal()" class="hover:text-amber-400">EU / UK / US Size Chart</button></li>
+            <li><button onclick="openWishlistModal()" class="hover:text-amber-400">Saved Wishlist</button></li>
+            <li><a href="#care-journal" class="hover:text-amber-400">Leather &amp; Suede Care</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3 space-y-3">
+          <h4 class="font-mono text-xs font-bold uppercase tracking-wider text-white">Private Drop List (10% Off)</h4>
+          <p class="text-xs text-stone-400">Join for early access to limited colorways &amp; use code <span class="font-mono text-amber-400 font-bold">STEP10</span>.</p>
+          <form onsubmit="handleVipSubscribe(event)" class="flex gap-2">
+            <input id="vip-email" type="email" required placeholder="you@domain.com" class="flex-1 px-3.5 py-2.5 rounded-full bg-stone-900 border border-stone-700 text-xs text-white outline-none focus:border-[#C25934]" />
+            <button type="submit" class="px-4 py-2.5 rounded-full bg-[#C25934] hover:bg-[#a84826] text-white font-bold text-xs">Join</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-stone-500">
+        <p>&copy; 2026 <strong class="text-stone-300">KOVA Footwear Studio</strong>. All rights reserved.</p>
+        <p class="font-mono text-[11px]">FREE 14-DAY SIZE EXCHANGES &bull; NATIONWIDE EXPRESS DELIVERY</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== PRODUCT DETAIL & SIZE SELECTION MODAL ==================== -->
+  <div id="pdp-modal" class="hidden fixed inset-0 z-50 bg-stone-950/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6 overflow-y-auto" onclick="closePdpModal()">
+    <div class="bg-[#FAF9F6] dark:bg-[#1C1A19] w-full max-w-4xl rounded-3xl shadow-2xl border border-stone-200 dark:border-stone-800 overflow-hidden my-auto max-h-[92vh] flex flex-col" onclick="event.stopPropagation()">
+      <div class="px-6 py-4 border-b border-stone-200 dark:border-stone-800 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span id="pdp-category" class="font-mono text-xs font-bold uppercase px-3 py-1 rounded-full bg-[#C25934]/10 text-[#C25934] dark:text-amber-400">Category</span>
+          <span id="pdp-sku" class="font-mono text-xs text-stone-400">KV-00</span>
+        </div>
+        <button onclick="closePdpModal()" aria-label="Close modal" class="w-9 h-9 rounded-full bg-stone-200/70 dark:bg-stone-800 flex items-center justify-center">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div id="pdp-body" class="p-6 sm:p-8 overflow-y-auto space-y-6"></div>
+    </div>
+  </div>
+
+  <!-- ==================== INTERACTIVE SIZE GUIDE MODAL ==================== -->
+  <div id="size-guide-modal" class="hidden fixed inset-0 z-50 bg-stone-950/75 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeSizeGuideModal()">
+    <div class="bg-white dark:bg-[#1C1A19] w-full max-w-2xl rounded-3xl shadow-2xl border border-stone-200 dark:border-stone-800 overflow-hidden max-h-[88vh] flex flex-col" onclick="event.stopPropagation()">
+      <div class="px-6 py-4 border-b border-stone-200 dark:border-stone-800 flex items-center justify-between">
+        <h3 class="font-serif font-bold text-2xl text-stone-900 dark:text-white">International Shoe Size Conversion</h3>
+        <button onclick="closeSizeGuideModal()" class="w-9 h-9 rounded-full bg-stone-200/70 dark:bg-stone-800 flex items-center justify-center"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="p-6 overflow-y-auto space-y-4 text-xs sm:text-sm">
+        <p class="text-stone-600 dark:text-stone-300">All KOVA footwear runs true to standard European (EU) sizing. If you have a wider forefoot or are between sizes, we recommend sizing up by 1 EU size.</p>
+        <div class="overflow-x-auto rounded-2xl border border-stone-200 dark:border-stone-800">
+          <table class="w-full text-left font-mono text-xs">
+            <thead class="bg-stone-100 dark:bg-stone-800 text-stone-700 dark:text-stone-200">
+              <tr>
+                <th class="p-3">EU Size</th>
+                <th class="p-3">UK Size</th>
+                <th class="p-3">US Men</th>
+                <th class="p-3">US Women</th>
+                <th class="p-3">Foot Length (cm)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-stone-100 dark:divide-stone-800">
+              <tr><td class="p-3 font-bold">EU 37</td><td class="p-3">UK 4</td><td class="p-3">5</td><td class="p-3">6.5</td><td class="p-3">23.5 cm</td></tr>
+              <tr><td class="p-3 font-bold">EU 38</td><td class="p-3">UK 5</td><td class="p-3">6</td><td class="p-3">7.5</td><td class="p-3">24.1 cm</td></tr>
+              <tr><td class="p-3 font-bold">EU 39</td><td class="p-3">UK 6</td><td class="p-3">6.5</td><td class="p-3">8.5</td><td class="p-3">24.8 cm</td></tr>
+              <tr><td class="p-3 font-bold">EU 40</td><td class="p-3">UK 6.5</td><td class="p-3">7.5</td><td class="p-3">9</td><td class="p-3">25.4 cm</td></tr>
+              <tr><td class="p-3 font-bold">EU 41</td><td class="p-3">UK 7.5</td><td class="p-3">8.5</td><td class="p-3">10</td><td class="p-3">26.0 cm</td></tr>
+              <tr><td class="p-3 font-bold">EU 42</td><td class="p-3">UK 8</td><td class="p-3">9</td><td class="p-3">10.5</td><td class="p-3">26.7 cm</td></tr>
+              <tr><td class="p-3 font-bold">EU 43</td><td class="p-3">UK 9</td><td class="p-3">10</td><td class="p-3">11.5</td><td class="p-3">27.3 cm</td></tr>
+              <tr><td class="p-3 font-bold">EU 44</td><td class="p-3">UK 10</td><td class="p-3">11</td><td class="p-3">12.5</td><td class="p-3">28.0 cm</td></tr>
+              <tr><td class="p-3 font-bold">EU 45</td><td class="p-3">UK 11</td><td class="p-3">12</td><td class="p-3">13.5</td><td class="p-3">28.6 cm</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== WISHLIST MODAL ==================== -->
+  <div id="wishlist-modal" class="hidden fixed inset-0 z-50 bg-stone-950/75 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeWishlistModal()">
+    <div class="bg-white dark:bg-[#1C1A19] w-full max-w-xl rounded-3xl shadow-2xl border border-stone-200 dark:border-stone-800 overflow-hidden max-h-[85vh] flex flex-col" onclick="event.stopPropagation()">
+      <div class="px-6 py-4 border-b border-stone-200 dark:border-stone-800 flex items-center justify-between">
+        <h3 class="font-serif font-bold text-2xl">Saved Footwear Wishlist</h3>
+        <button onclick="closeWishlistModal()" class="w-9 h-9 rounded-full bg-stone-200/70 dark:bg-stone-800 flex items-center justify-center"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div id="wishlist-body" class="p-6 overflow-y-auto space-y-3"></div>
+    </div>
+  </div>
+
+  <!-- ==================== ARTICLE READER MODAL ==================== -->
+  <div id="article-modal" class="hidden fixed inset-0 z-50 bg-stone-950/75 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeArticleModal()">
+    <div class="bg-white dark:bg-[#1C1A19] w-full max-w-lg rounded-3xl shadow-2xl border border-stone-200 dark:border-stone-800 p-6 sm:p-8" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between mb-4">
+        <span class="font-mono text-xs font-bold text-[#C25934] dark:text-amber-400">THE KOVA JOURNAL</span>
+        <button onclick="closeArticleModal()" class="w-8 h-8 rounded-full bg-stone-200/70 dark:bg-stone-800 flex items-center justify-center"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div id="article-modal-body" class="space-y-3"></div>
+    </div>
+  </div>
+
+  <!-- ==================== SLIDE-OUT SHOPPING BAG DRAWER ==================== -->
+  <div id="bag-drawer-overlay" class="hidden fixed inset-0 z-50 bg-stone-950/70 backdrop-blur-sm flex justify-end" onclick="toggleBagDrawer(false)">
+    <div class="w-full max-w-md bg-[#FAF9F6] dark:bg-[#1C1A19] h-full shadow-2xl flex flex-col justify-between border-l border-stone-200 dark:border-stone-800" onclick="event.stopPropagation()">
+      
+      <!-- Bag Header + Free Delivery Meter -->
+      <div class="p-5 border-b border-stone-200 dark:border-stone-800">
+        <div class="flex items-center justify-between mb-3">
+          <div class="flex items-center gap-2">
+            <h3 class="font-serif font-bold text-2xl">Your Shopping Bag</h3>
+            <span id="drawer-bag-count" class="font-mono text-xs px-2.5 py-0.5 rounded-full bg-[#C25934]/15 text-[#C25934] dark:text-amber-400 font-bold">0</span>
+          </div>
+          <button onclick="toggleBagDrawer(false)" class="w-9 h-9 rounded-full bg-stone-200/70 dark:bg-stone-800 flex items-center justify-center"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <div class="p-3 rounded-2xl bg-stone-200/60 dark:bg-stone-900">
+          <p id="shipping-progress-text" class="text-xs font-semibold mb-2">
+            Add <span class="font-mono font-bold text-[#C25934]">₦120,000</span> for Complimentary Express Delivery!
+          </p>
+          <div class="w-full h-1.5 rounded-full bg-stone-300 dark:bg-stone-800 overflow-hidden">
+            <div id="shipping-progress-bar" class="h-full bg-gradient-to-r from-[#C25934] to-amber-500 transition-all duration-300" style="width: 0%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bag Items List -->
+      <div id="bag-items-container" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
+
+      <!-- Bag Footer -->
+      <div id="bag-footer" class="p-5 border-t border-stone-200 dark:border-stone-800 bg-white dark:bg-[#161413] space-y-3">
+        <div>
+          <label for="delivery-zone" class="block font-mono text-[10px] uppercase tracking-wider text-stone-500 mb-1">Delivery Region</label>
+          <select id="delivery-zone" onchange="renderBag()" class="w-full px-3.5 py-2 rounded-xl bg-stone-100 dark:bg-stone-900 border border-stone-200 dark:border-stone-700 text-xs font-semibold outline-none">
+            <option value="3500">Lagos / Osogbo / Ibadan (₦3,500 — Free over ₦120k)</option>
+            <option value="5500">Abuja / Port Harcourt / Nationwide (₦5,500 — Free over ₦120k)</option>
+          </select>
+        </div>
+
+        <div class="flex gap-2">
+          <input id="promo-input" type="text" placeholder="Promo code (try STEP10)" class="flex-1 px-4 py-2 rounded-full bg-stone-100 dark:bg-stone-900 border border-stone-200 dark:border-stone-700 font-mono text-xs uppercase outline-none" />
+          <button onclick="applyPromoCode()" class="px-4 py-2 rounded-full bg-stone-900 dark:bg-stone-700 hover:bg-[#C25934] text-white font-bold text-xs transition">Apply</button>
+        </div>
+
+        <div class="space-y-1 text-xs sm:text-sm">
+          <div class="flex justify-between text-stone-500">
+            <span>Subtotal</span>
+            <span id="bag-subtotal" class="font-mono font-semibold text-stone-900 dark:text-white">₦0</span>
+          </div>
+          <div id="discount-row" class="hidden flex justify-between text-emerald-600 dark:text-emerald-400 font-medium">
+            <span>VIP Code (STEP10)</span>
+            <span id="bag-discount" class="font-mono">-₦0</span>
+          </div>
+          <div class="flex justify-between text-stone-500">
+            <span>Courier Delivery</span>
+            <span id="bag-shipping" class="font-mono font-semibold text-stone-900 dark:text-white">₦3,500</span>
+          </div>
+          <div class="flex justify-between text-base font-extrabold pt-2 border-t border-stone-200 dark:border-stone-800">
+            <span>Total</span>
+            <span id="bag-total" class="font-mono text-lg text-[#C25934] dark:text-amber-400">₦0</span>
+          </div>
+        </div>
+
+        <button onclick="handleCheckout()" class="w-full py-3.5 rounded-full bg-stone-900 dark:bg-[#C25934] hover:bg-[#C25934] text-white font-bold text-sm shadow-lg flex items-center justify-center gap-2 transition">
+          <i class="fa-solid fa-lock"></i>
+          <span>Complete Order</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION CONTAINER ==================== -->
+  <div id="toast-container" class="fixed top-20 right-4 z-[60] flex flex-col gap-2 pointer-events-none max-w-sm w-[calc(100%-2rem)]"></div>
+
+  <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+  <script>
+    function formatNaira(val) {
+      return '₦' + Math.round(val).toLocaleString('en-NG');
+    }
+
+    const FALLBACK_SHOE_IMG = 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85';
+
+    const BRANDS = [
+      { name: 'Nike', tag: 'Air Force & Dunk' },
+      { name: 'Adidas', tag: 'Samba & Boost' },
+      { name: 'New Balance', tag: '550 & Court' },
+      { name: 'Timberland', tag: '6-Inch Boots' },
+      { name: 'Clarks', tag: 'Wallabee & Dress' },
+      { name: 'Converse', tag: 'Chuck 70' },
+      { name: 'Dr. Martens', tag: '1461 Leather' },
+      { name: 'Vans', tag: 'Old Skool' },
+      { name: 'Crocs', tag: 'Classic Clogs' }
+    ];
+
+    // 1. REAL 16-SHOE CATALOG WITH VERIFIED REAL SHOE PHOTOGRAPHY & REAL NIGERIAN PRICES (₦)
+    const SHOES = [
+      {
+        id: 'nike-af1-white',
+        brand: 'Nike',
+        sku: 'CW2288-111',
+        name: "Nike Air Force 1 '07 Triple White",
+        category: 'Sneakers',
+        price: 85000,
+        originalPrice: 98000,
+        rating: 4.9,
+        reviews: 642,
+        badge: 'BESTSELLER',
+        material: 'Full-Grain Crisp Leather',
+        fitNote: 'Runs slightly roomy; true to EU size for standard feet.',
+        sizes: [38, 39, 40, 41, 42, 43, 44, 45],
+        image: 'https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=900&q=85',
+        colors: [
+          { name: 'Triple White', hex: '#FAF9F6', image: 'https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=900&q=85' },
+          { name: 'University Red / White', hex: '#DC2626', image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85' }
+        ],
+        description: 'The legendary hardwood-to-street icon featuring durable stitched leather overlays, perforated toe box, and encapsulated Nike Air sole cushioning.'
+      },
+      {
+        id: 'adidas-samba-og',
+        brand: 'Adidas',
+        sku: 'B75806',
+        name: 'Adidas Samba OG Cloud White / Core Black',
+        category: 'Sneakers',
+        price: 94000,
+        originalPrice: 108000,
+        rating: 4.9,
+        reviews: 518,
+        badge: 'TERRACE ICON',
+        material: 'Supple Leather & Suede T-Toe',
+        fitNote: 'Slim low-profile terrace fit. Size up 1 EU size for wide feet.',
+        sizes: [37, 38, 39, 40, 41, 42, 43, 44, 45],
+        image: 'https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?auto=format&fit=crop&w=900&q=85',
+        colors: [
+          { name: 'White / Black Gum', hex: '#F8FAFC', image: 'https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?auto=format&fit=crop&w=900&q=85' },
+          { name: 'Core Black / White', hex: '#18181B', image: 'https://images.unsplash.com/photo-1543508282-6319a3e2621f?auto=format&fit=crop&w=900&q=85' }
+        ],
+        description: 'Born on indoor football pitches in the 1950s, the Adidas Samba OG pairs soft full-grain leather with a signature suede T-toe and natural gum rubber outsole.'
+      },
+      {
+        id: 'nb-550-white-green',
+        brand: 'New Balance',
+        sku: 'BB550WT1',
+        name: 'New Balance 550 White / Varsity Green',
+        category: 'Sneakers',
+        price: 79000,
+        originalPrice: 92000,
+        rating: 4.9,
+        reviews: 384,
+        badge: 'RETRO COURT',
+        material: 'Perforated Leather & Mesh',
+        fitNote: 'True to EU size with supportive padded ankle collar.',
+        sizes: [38, 39, 40, 41, 42, 43, 44, 45],
+        image: 'https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=900&q=85',
+        colors: [
+          { name: 'White / Green', hex: '#15803D', image: 'https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=900&q=85' },
+          { name: 'Sea Salt / Grey', hex: '#94A3B8', image: 'https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?auto=format&fit=crop&w=900&q=85' }
+        ],
+        description: 'Originally debuted in 1989 as a pro basketball low-top, the New Balance 550 combines streamlined leather panels with a sturdy rubber cup sole.'
+      },
+      {
+        id: 'nike-dunk-panda',
+        brand: 'Nike',
+        sku: 'DD1391-100',
+        name: 'Nike Dunk Low Retro White / Black (Panda)',
+        category: 'Sneakers',
+        price: 88000,
+        originalPrice: 102000,
+        rating: 4.9,
+        reviews: 579,
+        badge: 'HIGH DEMAND',
+        material: 'Smooth Two-Tone Leather',
+        fitNote: 'True to EU size with lightweight foam midsole.',
+        sizes: [37, 38, 39, 40, 41, 42, 43, 44, 45],
+        image: 'https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=900&q=85',
+        colors: [
+          { name: 'White / Black Panda', hex: '#18181B', image: 'https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=900&q=85' }
+        ],
+        description: 'Created for the hardwood and adopted by street culture, the Nike Dunk Low features crisp black-and-white colorblocking and classic heritage traction.'
+      },
+      {
+        id: 'timberland-6inch-wheat',
+        brand: 'Timberland',
+        sku: 'TB010061713',
+        name: 'Timberland 6-Inch Premium Waterproof Boot',
+        category: 'Boots',
+        price: 125000,
+        originalPrice: 145000,
+        rating: 4.9,
+        reviews: 412,
+        badge: 'WATERPROOF NUBUCK',
+        material: 'Seam-Sealed Better Leather™',
+        fitNote: 'Runs half a size large; generous room for thick socks.',
+        sizes: [40, 41, 42, 43, 44, 45],
+        image: 'https://images.unsplash.com/photo-1520639888713-7851133b1ed0?auto=format&fit=crop&w=900&q=85',
+        colors: [
+          { name: 'Wheat Nubuck', hex: '#D97706', image: 'https://images.unsplash.com/photo-1520639888713-7851133b1ed0?auto=format&fit=crop&w=900&q=85' }
+        ],
+        description: 'The iconic original yellow boot crafted from waterproof nubuck leather with 400g PrimaLoft® insulation, padded leather collar, and rugged rubber lug outsole.'
+      },
+      {
+        id: 'clarks-wallabee-suede',
+        brand: 'Clarks',
+        sku: '26155515',
+        name: 'Clarks Originals Wallabee Suede Moccasin',
+        category: 'Loafers & Dress',
+        price: 70000,
+        originalPrice: 84000,
+        rating: 4.8,
+        reviews: 276,
+        badge: 'PEBBLE CREPE SOLE',
+        material: 'Stead’s English Suede',
+        fitNote: 'Relaxed moccasin toe box; true to EU size.',
+        sizes: [39, 40, 41, 42, 43, 44, 45],
+        image: 'https://images.unsplash.com/photo-1614252369475-531eba835eb1?auto=format&fit=crop&w=900&q=85',
+        colors: [
+          { name: 'Maple / Tan Suede', hex: '#B45309', image: 'https://images.unsplash.com/photo-1614252369475-531eba835eb1?auto=format&fit=crop&w=900&q=85' }
+        ],
+        description: 'Recognized worldwide for its clean moccasin construction and signature FSC®-certified natural rubber pebble crepe sole.'
+      },
+      {
+        id: 'converse-chuck-70',
+        brand: 'Converse',
+        sku: '162050C',
+        name: 'Converse Chuck 70 Classic High-Top',
+        category: 'Sneakers',
+        price: 65000,
+        originalPrice: 76000,
+        rating: 4.8,
+        reviews: 489,
+        badge: 'HEAVY 12OZ CANVAS',
+        material: '12oz Organic Cotton Canvas',
+        fitNote: 'Runs slightly long; true to EU size for everyday comfort.',
+        sizes: [37, 38, 39, 40, 41, 42, 43, 44, 45],
+        image: 'https://images.unsplash.com/photo-1607522370275-f14206abe5d3?auto=format&fit=crop&w=900&q=85',
+        colors: [
+          { name: 'Black / Egret', hex: '#18181B', image: 'https://images.unsplash.com/photo-1607522370275-f14206abe5d3?auto=format&fit=crop&w=900&q=85' },
+          { name: 'Parchment Cream', hex: '#F5F5F4', image: 'https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=900&q=85' }
+        ],
+        description: 'Upgraded 1970s Chuck Taylor featuring heavier-grade canvas, winged tongue stitching, glossy egret foxing tape, and OrthoLite® arch cushioning.'
+      },
+      {
+        id: 'nike-airmax-90',
+        brand: 'Nike',
+        sku: 'CN8490-002',
+        name: 'Nike Air Max 90 Essential',
+        category: 'Sneakers',
+        price: 75000,
+        originalPrice: 89000,
+        rating: 4.9,
+        reviews: 354,
+        badge: 'VISIBLE MAX AIR',
+        material: 'Mesh, Leather & TPU Accents',
+        fitNote: 'True to EU size with plush low-cut padded collar.',
+        sizes: [38, 39, 40, 41, 42, 43, 44, 45],
+        image: 'https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=900&q=85',
+        colors: [
+          { name: 'Wolf Grey / White', hex: '#71717A', image: 'https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=900&q=85' }
+        ],
+        description: 'Staying true to its ’90s running roots with a waffle rubber outsole, stitched overlays, and visible Max Air heel unit for all-day impact absorption.'
+      },
+      {
+        id: 'drmartens-1461-derby',
+        brand: 'Dr. Martens',
+        sku: '11838002',
+        name: 'Dr. Martens 1461 Smooth Leather 3-Eye Shoe',
+        category: 'Loafers & Dress',
+        price: 115000,
+        originalPrice: 132000,
+        rating: 4.9,
+        reviews: 238,
+        badge: 'GOODYEAR WELTED',
+        material: 'Polished Smooth Full-Grain Leather',
+        fitNote: 'Sturdy leather upper breaks in smoothly over first few wears.',
+        sizes: [39, 40, 41, 42, 43, 44, 45],
+        image: 'https://images.unsplash.com/photo-1638247025967-b4e38f787b76?auto=format&fit=crop&w=900&q=85',
+        colors: [
+          { name: 'Black Smooth', hex: '#18181B', image: 'https://images.unsplash.com/photo-1638247025967-b4e38f787b76?auto=format&fit=crop&w=900&q=85' }
+        ],
+        description: 'Built on the iconic air-cushioned AirWair™ sole with yellow Goodyear welt stitching—versatile enough for formal trousers or tailored denim.'
+      },
+      {
+        id: 'adidas-ultraboost-light',
+        brand: 'Adidas',
+        sku: 'HQ6339',
+        name: 'Adidas Ultraboost Light Running Shoe',
+        category: 'Running & Athletic',
+        price: 98000,
+        originalPrice: 114000,
+        rating: 4.9,
+        reviews: 319,
+        badge: 'LIGHT BOOST FOAM',
+        material: 'Primeknit+ Forged Upper',
+        fitNote: 'Adaptive sock-like Primeknit fit; true to EU size.',
+        sizes: [38, 39, 40, 41, 42, 43, 44, 45],
+        image: 'https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=900&q=85',
+        colors: [
+          { name: 'Core Black / Solar', hex: '#18181B', image: 'https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=900&q=85' }
+        ],
+        description: 'Engineered with 30% lighter BOOST cushioning and Continental™ Rubber outsole grip for effortless road runs and all-day standing comfort.'
+      },
+      {
+        id: 'vans-old-skool',
+        brand: 'Vans',
+        sku: 'VN000D3HY28',
+        name: 'Vans Old Skool Classic Black / White',
+        category: 'Sneakers',
+        price: 55000,
+        originalPrice: 65000,
+        rating: 4.8,
+        reviews: 530,
+        badge: 'EVERYDAY STAPLE',
+        material: 'Sturdy Suede & 10oz Canvas',
+        fitNote: 'True to EU size with signature waffle vulcanized outsole.',
+        sizes: [37, 38, 39, 40, 41, 42, 43, 44, 45],
+        image: 'https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=900&q=85',
+        colors: [
+          { name: 'Black / White Sidestripe', hex: '#18181B', image: 'https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=900&q=85' }
+        ],
+        description: 'The first skate shoe to bear the iconic leather Sidestripe, featuring reinforced toe caps, supportive padded collars, and rubber waffle outsoles.'
+      },
+      {
+        id: 'clarks-penny-loafer',
+        brand: 'Clarks',
+        sku: '26168124',
+        name: 'Clarks Un Brawley Executive Leather Penny Loafer',
+        category: 'Loafers & Dress',
+        price: 53000,
+        originalPrice: 64000,
+        rating: 4.8,
+        reviews: 247,
+        badge: 'OFFICE FAVORITE',
+        material: 'Polished Full-Grain Cow Leather',
+        fitNote: 'True to EU dress sizing with cushioned OrthoLite® footbed.',
+        sizes: [39, 40, 41, 42, 43, 44, 45],
+        image: 'https://images.unsplash.com/photo-1533867617858-e7b97e060509?auto=format&fit=crop&w=900&q=85',
+        colors: [
+          { name: 'Dark Tan / Espresso', hex: '#78350F', image: 'https://images.unsplash.com/photo-1533867617858-e7b97e060509?auto=format&fit=crop&w=900&q=85' }
+        ],
+        description: 'Refined slip-on penny loafer crafted from rich burnished leather with a shock-absorbing EVA sole built for long office days and formal occasions.'
+      },
+      {
+        id: 'crocs-classic-clog',
+        brand: 'Crocs',
+        sku: '10001-001',
+        name: 'Crocs Classic Croslite™ Clog',
+        category: 'Slides & Clogs',
+        price: 35000,
+        originalPrice: 42000,
+        rating: 4.8,
+        reviews: 615,
+        badge: 'FEATHERLIGHT 170G',
+        material: 'Water-Friendly Croslite™ Foam',
+        fitNote: 'Roomy comfort fit with pivoting heel strap.',
+        sizes: [37, 38, 39, 40, 41, 42, 43, 44, 45],
+        image: 'https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=85',
+        colors: [
+          { name: 'Charcoal / Slate', hex: '#334155', image: 'https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=85' }
+        ],
+        description: 'Iconic lightweight slip-on clog offering 360-degree Croslite™ foam comfort, ventilation ports for breathability, and effortless hose-off cleaning.'
+      },
+      {
+        id: 'nike-pegasus-41',
+        brand: 'Nike',
+        sku: 'FD2722-001',
+        name: 'Nike Air Zoom Pegasus 41 Road Runner',
+        category: 'Running & Athletic',
+        price: 92000,
+        originalPrice: 106000,
+        rating: 4.9,
+        reviews: 294,
+        badge: 'REACTX + DUAL ZOOM',
+        material: 'Engineered Breathable Mesh',
+        fitNote: 'True to EU running size with plush tongue & heel collar.',
+        sizes: [38, 39, 40, 41, 42, 43, 44, 45],
+        image: 'https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=900&q=85',
+        colors: [
+          { name: 'Pure Platinum / Black', hex: '#E2E8F0', image: 'https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=900&q=85' }
+        ],
+        description: 'Responsive everyday road trainer pairing ReactX foam midsole with dual forefoot and heel Air Zoom units for energized morning runs.'
+      },
+      {
+        id: 'clarks-chelsea-boot',
+        brand: 'Clarks',
+        sku: '26162445',
+        name: 'Clarks Clarkdale Rich Suede Chelsea Boot',
+        category: 'Boots',
+        price: 68000,
+        originalPrice: 80000,
+        rating: 4.8,
+        reviews: 218,
+        badge: 'SMART CASUAL BOOT',
+        material: 'Water-Resistant Brown Suede',
+        fitNote: 'True to EU size with stretch elastic side gussets.',
+        sizes: [39, 40, 41, 42, 43, 44, 45],
+        image: 'https://images.unsplash.com/photo-1608256246200-53e635b5b65f?auto=format&fit=crop&w=900&q=85',
+        colors: [
+          { name: 'Cola Brown Suede', hex: '#78350F', image: 'https://images.unsplash.com/photo-1608256246200-53e635b5b65f?auto=format&fit=crop&w=900&q=85' }
+        ],
+        description: 'Clean ankle-high Chelsea boot crafted from rich suede with woven pull tabs, leather lining, and a grippy stacked-effect outsole.'
+      },
+      {
+        id: 'adidas-adilette-slide',
+        brand: 'Adidas',
+        sku: 'HP6522',
+        name: 'Adidas Adilette 22 Contoured Slide',
+        category: 'Slides & Clogs',
+        price: 45000,
+        originalPrice: 54000,
+        rating: 4.8,
+        reviews: 311,
+        badge: 'CONTOURED COMFORT',
+        material: 'Bio-Based EVA Cushioning',
+        fitNote: 'True to EU size; sculpted footbed cradles the arch.',
+        sizes: [38, 39, 40, 41, 42, 43, 44, 45],
+        image: 'https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=900&q=85',
+        colors: [
+          { name: 'Desert Sand / Cream', hex: '#D6C7B2', image: 'https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=900&q=85' }
+        ],
+        description: 'Futuristic topography-inspired slide made with soft one-piece EVA cushioning for post-gym recovery, poolside lounging, and everyday errands.'
+      }
+    ];
+
+    const ARTICLES = [
+      {
+        title: 'Conditioning Full-Grain Leather & Suede',
+        body: `
+          <p class="text-sm text-stone-600 dark:text-stone-300 leading-relaxed">Quality leather improves with age when properly nourished:</p>
+          <ul class="text-sm text-stone-600 dark:text-stone-300 space-y-2 list-disc pl-5 my-3">
+            <li><strong>Insert Cedar Shoe Trees:</strong> Place raw cedar trees inside your loafers or boots immediately after wearing to absorb moisture and smooth toe-box creases.</li>
+            <li><strong>Suede Protection:</strong> Brush Chelsea boots gently in one direction with a crepe suede brush and apply a colorless water-repellent mist before rainy commutes.</li>
+            <li><strong>Cream Conditioning:</strong> Every 8–10 wears, massage a pea-sized drop of neutral beeswax cream into full-grain leather uppers.</li>
+          </ul>
+        `
+      },
+      {
+        title: 'Keeping Crisp White Court Soles Spotless',
+        body: `
+          <p class="text-sm text-stone-600 dark:text-stone-300 leading-relaxed">Maintain the fresh-out-of-the-box look of your Veloce or Apex sneakers in 3 easy steps:</p>
+          <ul class="text-sm text-stone-600 dark:text-stone-300 space-y-2 list-disc pl-5 my-3">
+            <li><strong>Wipe Midsoles Weekly:</strong> Use a damp microfiber cloth with warm water and mild dish soap along the rubber cup sole sidewall.</li>
+            <li><strong>Never Machine Wash Leather:</strong> Submerging full-grain Nappa leather in a washing machine strips natural oils. Spot-clean uppers with a soft horsehair brush.</li>
+            <li><strong>Air Dry Out of Direct Sun:</strong> Stuff sneakers with white tissue paper and air-dry in the shade to keep white rubber from yellowing.</li>
+          </ul>
+        `
+      }
+    ];
+
+    // 2. APPLICATION STATE
+    let state = {
+      selectedCategory: 'All',
+      selectedBrand: 'All',
+      sortBy: 'featured',
+      searchQuery: '',
+      cardColorIndex: {},
+      bag: JSON.parse(localStorage.getItem('kova_footwear_bag')) || [],
+      wishlist: JSON.parse(localStorage.getItem('kova_footwear_wishlist')) || [],
+      promoApplied: false
+    };
+
+    // 3. RENDER BRAND FILTER STRIP
+    function renderBrandsStrip() {
+      const grid = document.getElementById('brand-filter-grid');
+      if (!grid) return;
+      grid.innerHTML = BRANDS.map(b => {
+        const isSelected = state.selectedBrand === b.name;
+        return `
+          <button
+            onclick="filterBrand('${b.name}', true)"
+            class="p-3 rounded-2xl border text-center transition-all duration-200 flex flex-col items-center justify-center gap-0.5 ${
+              isSelected
+                ? 'bg-stone-900 dark:bg-[#C25934] text-white border-stone-900 dark:border-[#C25934] shadow-md'
+                : 'bg-white dark:bg-[#1C1A19] hover:border-[#C25934] border-stone-200/80 dark:border-stone-800 shadow-sm'
+            }"
+          >
+            <span class="font-serif font-bold text-base sm:text-lg leading-tight ${isSelected ? 'text-white' : 'text-stone-900 dark:text-white'}">
+              ${b.name}
+            </span>
+            <span class="font-mono text-[10px] ${isSelected ? 'text-amber-300' : 'text-stone-400'}">
+              ${b.tag}
+            </span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    // 4. RENDER SHOE COLLECTION CARDS WITH REAL PHOTOGRAPHY
+    function renderCollection() {
+      const grid = document.getElementById('shoe-grid');
+      const emptyEl = document.getElementById('empty-collection');
+      const countEl = document.getElementById('collection-count');
+
+      let filtered = SHOES.filter(s => {
+        const matchCat = state.selectedCategory === 'All' || s.category === state.selectedCategory;
+        const matchBrand = state.selectedBrand === 'All' || s.brand === state.selectedBrand;
+        const q = state.searchQuery.trim().toLowerCase();
+        const matchQ = !q ||
+          s.name.toLowerCase().includes(q) ||
+          s.brand.toLowerCase().includes(q) ||
+          s.category.toLowerCase().includes(q) ||
+          s.material.toLowerCase().includes(q) ||
+          s.sku.toLowerCase().includes(q) ||
+          s.colors.some(c => c.name.toLowerCase().includes(q));
+        return matchCat && matchBrand && matchQ;
+      });
+
+      if (state.sortBy === 'price-asc') filtered.sort((a, b) => a.price - b.price);
+      else if (state.sortBy === 'price-desc') filtered.sort((a, b) => b.price - a.price);
+      else if (state.sortBy === 'rating') filtered.sort((a, b) => b.rating - a.rating || b.reviews - a.reviews);
+
+      const brandSuffix = state.selectedBrand !== 'All' ? ` (${state.selectedBrand})` : '';
+      countEl.textContent = `Showing ${filtered.length} pair${filtered.length === 1 ? '' : 's'}${brandSuffix}`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        emptyEl.classList.remove('hidden');
+        return;
+      }
+
+      emptyEl.classList.add('hidden');
+      grid.innerHTML = filtered.map(shoe => {
+        const colorIdx = state.cardColorIndex[shoe.id] || 0;
+        const activeColor = shoe.colors[colorIdx] || shoe.colors[0];
+        const displayImg = activeColor.image || shoe.image;
+        const isWished = state.wishlist.includes(shoe.id);
+
+        return `
+          <div class="group rounded-3xl bg-white dark:bg-[#1C1A19] border border-stone-200/80 dark:border-stone-800 hover:border-[#C25934]/60 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between overflow-hidden">
+            
+            <!-- Top Real Photography Container -->
+            <div>
+              <div class="relative aspect-[4/3] bg-stone-100 dark:bg-stone-900 overflow-hidden">
+                <img
+                  src="${displayImg}"
+                  onerror="this.onerror=null;this.src='${FALLBACK_SHOE_IMG}';"
+                  alt="${shoe.name}"
+                  loading="lazy"
+                  onclick="openPdpModal('${shoe.id}')"
+                  class="w-full h-full object-cover cursor-pointer group-hover:scale-105 transition-transform duration-500"
+                />
+
+                <!-- Top Overlay Badges -->
+                <div class="absolute top-3 left-3 right-3 flex items-center justify-between gap-2 pointer-events-none">
+                  <span class="px-2.5 py-1 rounded-full bg-stone-950/80 backdrop-blur-md text-white font-mono text-[10px] font-bold tracking-wider uppercase">
+                    ${shoe.brand}
+                  </span>
+                  <button onclick="toggleWishlist('${shoe.id}')" aria-label="Save to wishlist" class="pointer-events-auto w-8 h-8 rounded-full bg-white/90 dark:bg-stone-900/90 backdrop-blur-md flex items-center justify-center text-sm shadow transition ${isWished ? 'text-[#C25934]' : 'text-stone-500 hover:text-[#C25934]'}">
+                    <i class="${isWished ? 'fa-solid' : 'fa-regular'} fa-heart"></i>
+                  </button>
+                </div>
+
+                <!-- Bottom Colorway Swatches Bar -->
+                ${shoe.colors.length > 1 ? `
+                  <div class="absolute bottom-2.5 left-3 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/90 dark:bg-stone-900/90 backdrop-blur-md shadow-sm">
+                    ${shoe.colors.map((c, idx) => `
+                      <button
+                        type="button"
+                        onclick="switchCardColor('${shoe.id}', ${idx})"
+                        title="${c.name}"
+                        class="w-3.5 h-3.5 rounded-full transition-transform ${idx === colorIdx ? 'ring-2 ring-offset-1 ring-[#C25934] scale-110' : 'opacity-80 hover:opacity-100'}"
+                        style="background-color: ${c.hex}; border: 1px solid rgba(120,113,108,0.5);"
+                      ></button>
+                    `).join('')}
+                  </div>
+                ` : ''}
+              </div>
+
+              <!-- Card Details -->
+              <div class="p-5 pb-3">
+                <div class="flex items-center justify-between text-xs text-stone-500 mb-1">
+                  <span class="font-mono text-[10px] uppercase">${shoe.category}</span>
+                  <span class="font-mono font-semibold text-stone-800 dark:text-stone-200">★ ${shoe.rating} <span class="text-stone-400 font-normal">(${shoe.reviews})</span></span>
+                </div>
+
+                <h3 onclick="openPdpModal('${shoe.id}')" class="font-serif font-bold text-xl text-stone-900 dark:text-white group-hover:text-[#C25934] dark:group-hover:text-amber-400 transition cursor-pointer leading-snug">
+                  ${shoe.name}
+                </h3>
+
+                <p class="font-mono text-[11px] text-stone-400 mt-1">
+                  Sizes: EU ${shoe.sizes[0]}–${shoe.sizes[shoe.sizes.length - 1]} &bull; ${activeColor.name}
+                </p>
+              </div>
+            </div>
+
+            <!-- Card Footer -->
+            <div class="px-5 pb-5 pt-2">
+              <div class="flex items-baseline justify-between pt-2.5 border-t border-stone-100 dark:border-stone-800">
+                <div>
+                  <span class="font-mono font-extrabold text-lg text-stone-900 dark:text-white">${formatNaira(shoe.price)}</span>
+                  ${shoe.originalPrice ? `<span class="font-mono text-xs text-stone-400 line-through ml-1.5">${formatNaira(shoe.originalPrice)}</span>` : ''}
+                </div>
+                <button onclick="openPdpModal('${shoe.id}')" class="px-4 py-2 rounded-full bg-stone-900 dark:bg-[#C25934] hover:bg-[#C25934] dark:hover:bg-[#a84826] text-white font-bold text-xs transition shadow-sm">
+                  Select Size
+                </button>
+              </div>
+            </div>
+
+          </div>
+        `;
+      }).join('');
+    }
+
+    function switchCardColor(shoeId, idx) {
+      state.cardColorIndex[shoeId] = idx;
+      renderCollection();
+    }
+
+    // 5. FILTERING, SEARCH & SORTING
+    function filterCategory(cat, scroll = false) {
+      state.selectedCategory = cat;
+      document.querySelectorAll('.cat-tab').forEach(btn => {
+        const active = btn.getAttribute('data-cat') === cat;
+        btn.className = active
+          ? 'cat-tab active px-4 py-2 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition bg-stone-900 dark:bg-[#C25934] text-white shadow-sm'
+          : 'cat-tab px-4 py-2 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition bg-white dark:bg-[#1C1A19] text-stone-700 dark:text-stone-300 border border-stone-200 dark:border-stone-800 hover:border-[#C25934]';
+      });
+      renderCollection();
+      if (scroll) document.getElementById('collection-section').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function filterBrand(brand, scroll = false) {
+      state.selectedBrand = brand;
+      const brandSel = document.getElementById('brand-select');
+      if (brandSel) brandSel.value = brand;
+      renderBrandsStrip();
+      renderCollection();
+      if (scroll) document.getElementById('collection-section').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function handleSort(val) {
+      state.sortBy = val;
+      renderCollection();
+    }
+
+    function resetFilters() {
+      state.selectedCategory = 'All';
+      state.selectedBrand = 'All';
+      state.searchQuery = '';
+      state.sortBy = 'featured';
+      document.getElementById('brand-select').value = 'All';
+      document.getElementById('sort-select').value = 'featured';
+      const sIn = document.getElementById('search-input');
+      if (sIn) sIn.value = '';
+      document.getElementById('clear-search-btn').classList.add('hidden');
+      renderBrandsStrip();
+      filterCategory('All', false);
+    }
+
+    function handleSearch(query, isMobile = false) {
+      state.searchQuery = query;
+      renderCollection();
+
+      const clearBtn = document.getElementById('clear-search-btn');
+      if (clearBtn) clearBtn.classList.toggle('hidden', !query.trim());
+
+      const dropdown = isMobile ? document.getElementById('mobile-search-results') : document.getElementById('search-dropdown');
+      const list = isMobile ? dropdown : document.getElementById('search-results-list');
+
+      if (!query.trim()) {
+        dropdown.classList.add('hidden');
+        return;
+      }
+
+      const q = query.toLowerCase();
+      const matches = SHOES.filter(s =>
+        s.name.toLowerCase().includes(q) ||
+        s.brand.toLowerCase().includes(q) ||
+        s.category.toLowerCase().includes(q) ||
+        s.material.toLowerCase().includes(q)
+      );
+
+      dropdown.classList.remove('hidden');
+      if (matches.length === 0) {
+        list.innerHTML = `<div class="p-4 text-xs text-stone-500 text-center">No shoes matching "${query}"</div>`;
+        return;
+      }
+
+      list.innerHTML = matches.map(s => `
+        <div onclick="openPdpModal('${s.id}'); document.getElementById('search-dropdown').classList.add('hidden');" class="p-3 hover:bg-stone-100 dark:hover:bg-stone-800 cursor-pointer flex items-center gap-3">
+          <img src="${s.image}" onerror="this.onerror=null;this.src='${FALLBACK_SHOE_IMG}';" alt="${s.name}" class="w-12 h-12 rounded-xl object-cover flex-shrink-0 bg-stone-100" />
+          <div class="min-w-0 flex-1">
+            <span class="font-mono text-[10px] font-bold uppercase text-[#C25934] dark:text-amber-400">${s.brand}</span>
+            <p class="font-bold text-xs text-stone-900 dark:text-white truncate">${s.name}</p>
+            <p class="font-mono text-[10px] text-stone-500">${s.category}</p>
+          </div>
+          <span class="font-mono font-bold text-xs text-stone-900 dark:text-white flex-shrink-0">${formatNaira(s.price)}</span>
+        </div>
+      `).join('');
+    }
+
+    function clearSearch() {
+      document.getElementById('search-input').value = '';
+      state.searchQuery = '';
+      document.getElementById('clear-search-btn').classList.add('hidden');
+      document.getElementById('search-dropdown').classList.add('hidden');
+      renderCollection();
+    }
+
+    // 6. PRODUCT DETAIL MODAL WITH INTERACTIVE SIZE SELECTOR
+    let activePdpState = { shoeId: null, colorIdx: 0, size: null };
+
+    function openPdpModal(shoeId) {
+      const s = SHOES.find(item => item.id === shoeId);
+      if (!s) return;
+
+      const initialColorIdx = state.cardColorIndex[shoeId] || 0;
+      activePdpState = { shoeId: s.id, colorIdx: initialColorIdx, size: null };
+      const c = s.colors[initialColorIdx];
+      const activeImg = c.image || s.image;
+
+      document.getElementById('pdp-category').textContent = `${s.brand} • ${s.category}`;
+      document.getElementById('pdp-sku').textContent = `STYLE: ${s.sku}`;
+
+      document.getElementById('pdp-body').innerHTML = `
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+          <!-- Left Real Shoe Photography -->
+          <div class="md:col-span-5 bg-stone-100 dark:bg-[#161413] rounded-3xl overflow-hidden border border-stone-200/70 dark:border-stone-800 flex flex-col">
+            <div class="aspect-[4/3] w-full overflow-hidden">
+              <img
+                id="pdp-shoe-img"
+                src="${activeImg}"
+                onerror="this.onerror=null;this.src='${FALLBACK_SHOE_IMG}';"
+                alt="${s.name}"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="p-3.5 text-center border-t border-stone-200/70 dark:border-stone-800">
+              <span class="font-mono text-[11px] font-semibold text-stone-600 dark:text-stone-300">
+                Upper Material: ${s.material}
+              </span>
+            </div>
+          </div>
+
+          <!-- Right Options & Size Matrix -->
+          <div class="md:col-span-7 space-y-5">
+            <div>
+              <div class="flex items-center gap-2 text-xs font-mono text-amber-500 mb-1">
+                <span>★★★★★</span>
+                <span class="text-stone-600 dark:text-stone-300 font-bold">${s.rating} (${s.reviews} Verified Buyers)</span>
+              </div>
+              <h2 class="font-serif font-bold text-3xl text-stone-900 dark:text-white">${s.name}</h2>
+              <div class="flex items-baseline gap-3 mt-1.5">
+                <span class="font-mono font-extrabold text-2xl text-[#C25934] dark:text-amber-400">${formatNaira(s.price)}</span>
+                ${s.originalPrice ? `<span class="font-mono text-sm text-stone-400 line-through">${formatNaira(s.originalPrice)}</span>` : ''}
+                <span class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-full">Original Boxed &bull; In Stock</span>
+              </div>
+            </div>
+
+            <p class="text-sm text-stone-600 dark:text-stone-300 leading-relaxed">${s.description}</p>
+
+            <!-- Colorway Selector -->
+            <div>
+              <p class="font-mono text-xs uppercase text-stone-500 mb-2">
+                Colorway: <strong id="pdp-color-name" class="text-stone-900 dark:text-white">${c.name}</strong>
+              </p>
+              <div class="flex flex-wrap gap-2">
+                ${s.colors.map((col, idx) => `
+                  <button
+                    type="button"
+                    onclick="selectPdpColor('${s.id}', ${idx}, this)"
+                    class="pdp-col-btn flex items-center gap-2 px-3.5 py-1.5 rounded-full border text-xs font-semibold transition ${idx === initialColorIdx ? 'border-[#C25934] bg-[#C25934]/10 text-[#C25934] dark:text-amber-400' : 'border-stone-300 dark:border-stone-700'}"
+                  >
+                    <span class="w-3.5 h-3.5 rounded-full border border-stone-400" style="background-color:${col.hex}"></span>
+                    <span>${col.name}</span>
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+
+            <!-- Interactive EU Size Picker -->
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="font-mono text-xs uppercase text-stone-500">Select Size (EU): <strong id="pdp-size-label" class="text-[#C25934] dark:text-amber-400">Choose a size</strong></span>
+                <button type="button" onclick="openSizeGuideModal()" class="font-mono text-xs underline text-stone-600 dark:text-stone-300 hover:text-[#C25934]">Size Chart</button>
+              </div>
+              <div class="grid grid-cols-4 sm:grid-cols-6 gap-2">
+                ${s.sizes.map(sz => `
+                  <button
+                    type="button"
+                    onclick="selectPdpSize(${sz}, this)"
+                    class="pdp-size-btn py-2.5 rounded-xl border border-stone-300 dark:border-stone-700 font-mono text-xs font-bold hover:border-[#C25934] transition"
+                  >
+                    EU ${sz}
+                  </button>
+                `).join('')}
+              </div>
+              <p class="text-[11px] text-stone-500 mt-2"><i class="fa-solid fa-circle-info text-[#C25934] mr-1"></i>${s.fitNote}</p>
+            </div>
+
+            <!-- Add to Bag CTA -->
+            <div class="flex gap-3 pt-2">
+              <button onclick="confirmPdpAddToBag()" class="flex-1 py-3.5 px-6 rounded-full bg-stone-900 dark:bg-[#C25934] hover:bg-[#C25934] text-white font-bold text-sm shadow-lg transition flex items-center justify-center gap-2">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span>Add Pair to Bag — ${formatNaira(s.price)}</span>
+              </button>
+              <button onclick="toggleWishlist('${s.id}')" class="px-4 py-3.5 rounded-full border border-stone-300 dark:border-stone-700 hover:border-[#C25934] text-sm font-bold">
+                <i class="fa-regular fa-heart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+
+      document.getElementById('pdp-modal').classList.remove('hidden');
+    }
+
+    function selectPdpColor(shoeId, idx, btn) {
+      const s = SHOES.find(i => i.id === shoeId);
+      activePdpState.colorIdx = idx;
+      const c = s.colors[idx];
+      document.getElementById('pdp-color-name').textContent = c.name;
+      const imgEl = document.getElementById('pdp-shoe-img');
+      if (imgEl && c.image) imgEl.src = c.image;
+      document.querySelectorAll('.pdp-col-btn').forEach(b => {
+        b.className = 'pdp-col-btn flex items-center gap-2 px-3.5 py-1.5 rounded-full border text-xs font-semibold transition border-stone-300 dark:border-stone-700';
+      });
+      btn.className = 'pdp-col-btn flex items-center gap-2 px-3.5 py-1.5 rounded-full border text-xs font-semibold transition border-[#C25934] bg-[#C25934]/10 text-[#C25934] dark:text-amber-400';
+    }
+
+    function selectPdpSize(sz, btn) {
+      activePdpState.size = sz;
+      const ukMap = { 37: 4, 38: 5, 39: 6, 40: 6.5, 41: 7.5, 42: 8, 43: 9, 44: 10, 45: 11 };
+      document.getElementById('pdp-size-label').textContent = `EU ${sz} (UK ${ukMap[sz] || ''})`;
+      document.querySelectorAll('.pdp-size-btn').forEach(b => {
+        b.className = 'pdp-size-btn py-2.5 rounded-xl border border-stone-300 dark:border-stone-700 font-mono text-xs font-bold hover:border-[#C25934] transition';
+      });
+      btn.className = 'pdp-size-btn py-2.5 rounded-xl border-2 border-[#C25934] bg-[#C25934] text-white font-mono text-xs font-bold shadow';
+    }
+
+    function confirmPdpAddToBag() {
+      if (!activePdpState.size) {
+        showToast('Please select an EU size first.', 'amber');
+        return;
+      }
+      const s = SHOES.find(i => i.id === activePdpState.shoeId);
+      const colorName = s.colors[activePdpState.colorIdx].name;
+      addToBag(s.id, colorName, activePdpState.size);
+      closePdpModal();
+    }
+
+    function closePdpModal() {
+      document.getElementById('pdp-modal').classList.add('hidden');
+    }
+
+    // 7. WISHLIST LOGIC
+    function toggleWishlist(shoeId) {
+      const idx = state.wishlist.indexOf(shoeId);
+      const s = SHOES.find(i => i.id === shoeId);
+      if (idx > -1) {
+        state.wishlist.splice(idx, 1);
+        showToast(`Removed ${s.name} from wishlist.`);
+      } else {
+        state.wishlist.push(shoeId);
+        showToast(`Saved ${s.name} to wishlist.`);
+      }
+      localStorage.setItem('kova_footwear_wishlist', JSON.stringify(state.wishlist));
+      updateWishlistBadge();
+      renderCollection();
+    }
+
+    function updateWishlistBadge() {
+      const badge = document.getElementById('wishlist-badge');
+      badge.textContent = state.wishlist.length;
+      badge.classList.toggle('hidden', state.wishlist.length === 0);
+    }
+
+    function openWishlistModal() {
+      const body = document.getElementById('wishlist-body');
+      const items = state.wishlist.map(id => SHOES.find(s => s.id === id)).filter(Boolean);
+      if (items.length === 0) {
+        body.innerHTML = `<p class="text-center py-10 text-sm text-stone-500">Your wishlist is empty. Tap the heart icon on any shoe to save it here.</p>`;
+      } else {
+        body.innerHTML = items.map(s => `
+          <div class="p-3.5 rounded-2xl bg-stone-100 dark:bg-stone-800/80 flex items-center justify-between gap-3">
+            <div>
+              <h4 class="font-serif font-bold text-lg">${s.name}</h4>
+              <p class="font-mono text-xs text-[#C25934] dark:text-amber-400 font-bold">${formatNaira(s.price)}</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <button onclick="closeWishlistModal(); openPdpModal('${s.id}');" class="px-4 py-2 rounded-full bg-stone-900 dark:bg-[#C25934] text-white text-xs font-bold">Select Size</button>
+              <button onclick="toggleWishlist('${s.id}'); openWishlistModal();" class="p-2 text-stone-400 hover:text-rose-500"><i class="fa-solid fa-trash"></i></button>
+            </div>
+          </div>
+        `).join('');
+      }
+      document.getElementById('wishlist-modal').classList.remove('hidden');
+    }
+
+    function closeWishlistModal() {
+      document.getElementById('wishlist-modal').classList.add('hidden');
+    }
+
+    // 8. SHOPPING BAG & CHECKOUT
+    function saveBag() {
+      localStorage.setItem('kova_footwear_bag', JSON.stringify(state.bag));
+      renderBag();
+    }
+
+    function addToBag(shoeId, colorName, size) {
+      const s = SHOES.find(i => i.id === shoeId);
+      if (!s) return;
+      const matchedCol = s.colors.find(c => c.name === colorName) || s.colors[0];
+      const existing = state.bag.find(item => item.id === shoeId && item.color === colorName && item.size === size);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        state.bag.push({
+          id: s.id,
+          brand: s.brand,
+          name: s.name,
+          price: s.price,
+          color: colorName,
+          image: matchedCol.image || s.image,
+          size: size,
+          qty: 1
+        });
+      }
+      saveBag();
+      showToast(`Added ${s.name} (EU ${size}) to bag.`);
+    }
+
+    function addRotationBundle() {
+      addToBag('clarks-penny-loafer', 'Dark Tan / Espresso', 42);
+      addToBag('nike-af1-white', 'Triple White', 42);
+      state.promoApplied = true;
+      saveBag();
+      toggleBagDrawer(true);
+    }
+
+    function updateBagQty(idx, delta) {
+      if (!state.bag[idx]) return;
+      state.bag[idx].qty += delta;
+      if (state.bag[idx].qty <= 0) state.bag.splice(idx, 1);
+      saveBag();
+    }
+
+    function removeBagItem(idx) {
+      state.bag.splice(idx, 1);
+      saveBag();
+    }
+
+    function applyPromoCode() {
+      const code = document.getElementById('promo-input').value.trim().toUpperCase();
+      if (code === 'STEP10') {
+        state.promoApplied = true;
+        renderBag();
+        showToast('VIP code STEP10 applied (10% off)!');
+      } else {
+        showToast('Invalid code. Try STEP10 for 10% off.', 'amber');
+      }
+    }
+
+    function renderBag() {
+      const badge = document.getElementById('bag-badge');
+      const drawerCount = document.getElementById('drawer-bag-count');
+      const container = document.getElementById('bag-items-container');
+      const footer = document.getElementById('bag-footer');
+
+      const totalQty = state.bag.reduce((sum, i) => sum + i.qty, 0);
+      badge.textContent = totalQty;
+      drawerCount.textContent = totalQty;
+
+      const subtotal = state.bag.reduce((sum, i) => sum + i.price * i.qty, 0);
+      const threshold = 120000;
+      const pct = Math.min(100, Math.round((subtotal / threshold) * 100));
+      const rem = Math.max(0, threshold - subtotal);
+
+      document.getElementById('shipping-progress-bar').style.width = `${pct}%`;
+      document.getElementById('shipping-progress-text').innerHTML = rem === 0
+        ? `<span class="text-emerald-600 dark:text-emerald-400"><i class="fa-solid fa-circle-check"></i> Unlocked Complimentary Express Delivery!</span>`
+        : `Add <span class="font-mono font-bold text-[#C25934]">${formatNaira(rem)}</span> more for Free Express Delivery`;
+
+      if (state.bag.length === 0) {
+        footer.classList.add('hidden');
+        container.innerHTML = `
+          <div class="text-center py-14">
+            <i class="fa-solid fa-bag-shopping text-3xl text-stone-300 mb-3"></i>
+            <h4 class="font-serif font-bold text-2xl">Your bag is empty</h4>
+            <p class="text-xs text-stone-500 mt-1 mb-5">Explore our handcrafted sneakers, loafers, boots &amp; heels.</p>
+            <button onclick="toggleBagDrawer(false)" class="px-6 py-2.5 rounded-full bg-stone-900 dark:bg-[#C25934] text-white text-xs font-bold">Explore Footwear</button>
+          </div>
+        `;
+        return;
+      }
+
+      footer.classList.remove('hidden');
+      container.innerHTML = state.bag.map((item, idx) => `
+        <div class="p-3.5 rounded-2xl bg-white dark:bg-[#161413] border border-stone-200/70 dark:border-stone-800 flex items-center gap-3">
+          <img src="${item.image || FALLBACK_SHOE_IMG}" onerror="this.onerror=null;this.src='${FALLBACK_SHOE_IMG}';" alt="${item.name}" class="w-16 h-16 rounded-xl object-cover flex-shrink-0 bg-stone-100" />
+          <div class="min-w-0 flex-1">
+            <h4 class="font-serif font-bold text-base leading-tight truncate">${item.name}</h4>
+            <p class="font-mono text-[11px] text-stone-500 mt-0.5">${item.color} &bull; <strong>EU ${item.size}</strong></p>
+            <p class="font-mono font-bold text-sm text-[#C25934] dark:text-amber-400 mt-1">${formatNaira(item.price * item.qty)}</p>
+          </div>
+          <div class="flex flex-col items-end gap-1.5">
+            <button onclick="removeBagItem(${idx})" class="text-stone-400 hover:text-rose-500 p-1"><i class="fa-solid fa-trash-can text-xs"></i></button>
+            <div class="flex items-center bg-stone-100 dark:bg-stone-900 rounded-full border border-stone-200 dark:border-stone-700">
+              <button onclick="updateBagQty(${idx}, -1)" class="w-6 h-6 font-bold text-xs">-</button>
+              <span class="px-2 font-mono text-xs font-bold">${item.qty}</span>
+              <button onclick="updateBagQty(${idx}, 1)" class="w-6 h-6 font-bold text-xs">+</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+      const baseShip = parseInt(document.getElementById('delivery-zone').value, 10) || 3500;
+      const discount = state.promoApplied ? Math.round(subtotal * 0.1) : 0;
+      const shipping = subtotal >= threshold ? 0 : baseShip;
+      const total = subtotal - discount + shipping;
+
+      document.getElementById('bag-subtotal').textContent = formatNaira(subtotal);
+      document.getElementById('discount-row').classList.toggle('hidden', !state.promoApplied);
+      document.getElementById('bag-discount').textContent = `-${formatNaira(discount)}`;
+      document.getElementById('bag-shipping').textContent = shipping === 0 ? 'FREE' : formatNaira(shipping);
+      document.getElementById('bag-total').textContent = formatNaira(total);
+    }
+
+    function toggleBagDrawer(open) {
+      document.getElementById('bag-drawer-overlay').classList.toggle('hidden', !open);
+    }
+
+    function handleCheckout() {
+      const ref = 'KOVA-' + Math.floor(10000 + Math.random() * 90000);
+      document.getElementById('bag-footer').classList.add('hidden');
+      document.getElementById('bag-items-container').innerHTML = `
+        <div class="text-center py-10 px-4 space-y-4">
+          <div class="w-16 h-16 rounded-full bg-emerald-500/15 text-emerald-500 flex items-center justify-center mx-auto text-3xl">
+            <i class="fa-solid fa-circle-check"></i>
+          </div>
+          <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-stone-200 dark:bg-stone-800">ORDER CONFIRMED &bull; ${ref}</span>
+          <h4 class="font-serif font-bold text-3xl">Thank you for stepping with KOVA!</h4>
+          <p class="text-xs sm:text-sm text-stone-500 leading-relaxed">
+            Your handcrafted footwear is being packed in our signature dust bags and rigid keepsake boxes. Tracking ID: <strong class="font-mono">${ref}</strong>.
+          </p>
+          <button onclick="toggleBagDrawer(false)" class="px-6 py-3 rounded-full bg-stone-900 dark:bg-[#C25934] text-white font-bold text-xs">Continue Browsing</button>
+        </div>
+      `;
+      state.bag = [];
+      state.promoApplied = false;
+      localStorage.removeItem('kova_footwear_bag');
+      document.getElementById('bag-badge').textContent = '0';
+      document.getElementById('drawer-bag-count').textContent = '0';
+    }
+
+    // 9. MODALS, THEME & TOASTS
+    function openSizeGuideModal() { document.getElementById('size-guide-modal').classList.remove('hidden'); }
+    function closeSizeGuideModal() { document.getElementById('size-guide-modal').classList.add('hidden'); }
+
+    function openArticleModal(idx) {
+      const a = ARTICLES[idx];
+      document.getElementById('article-modal-body').innerHTML = `<h3 class="font-serif font-bold text-2xl">${a.title}</h3>${a.body}`;
+      document.getElementById('article-modal').classList.remove('hidden');
+    }
+    function closeArticleModal() { document.getElementById('article-modal').classList.add('hidden'); }
+
+    function handleVipSubscribe(e) {
+      e.preventDefault();
+      document.getElementById('vip-email').value = '';
+      showToast('Welcome to KOVA! Use code STEP10 at checkout for 10% off.');
+    }
+
+    function toggleMobileMenu() { document.getElementById('mobile-menu-overlay').classList.toggle('hidden'); }
+    function toggleMobileSearch() { document.getElementById('mobile-search-bar').classList.toggle('hidden'); }
+
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      localStorage.setItem('kova_theme', isDark ? 'dark' : 'light');
+      document.getElementById('theme-icon').className = isDark ? 'fa-solid fa-sun' : 'fa-solid fa-moon';
+    }
+
+    function showToast(msg, tone = 'default') {
+      const container = document.getElementById('toast-container');
+      const el = document.createElement('div');
+      const border = tone === 'amber' ? 'border-amber-500' : 'border-[#C25934]';
+      el.className = `pointer-events-auto bg-stone-900 text-white px-4 py-3 rounded-2xl shadow-2xl border-l-4 ${border} text-xs sm:text-sm font-semibold flex items-center justify-between gap-3 transition-all`;
+      el.innerHTML = `<span>${msg}</span><button onclick="this.parentElement.remove()" class="text-stone-400 hover:text-white"><i class="fa-solid fa-xmark"></i></button>`;
+      container.appendChild(el);
+      setTimeout(() => { el.style.opacity = '0'; setTimeout(() => el.remove(), 300); }, 3200);
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      if (localStorage.getItem('kova_theme') === 'dark') {
+        document.documentElement.classList.add('dark');
+        document.getElementById('theme-icon').className = 'fa-solid fa-sun';
+      }
+      renderBrandsStrip();
+      renderCollection();
+      renderBag();
+      updateWishlistBadge();
+    });
+  </script>
+</body>
+</html>
